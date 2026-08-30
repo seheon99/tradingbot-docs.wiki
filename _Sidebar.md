@@ -9,6 +9,7 @@
 <summary>기획</summary>
 
 - [[기획|Planning]]
+- [[제품 경험 원칙|Planning-Product-Experience]]
 - [[사용자 페르소나|User Persona]]
 
 </details>
