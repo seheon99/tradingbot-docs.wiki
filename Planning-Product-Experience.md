@@ -6,9 +6,9 @@
 
 StockSpoon에 나타나는 시스템은 토스가 공개한 제품 시스템을 우선 참고해 설계한다. 이는 화면 디자인만이 아니라 사용자 문구, 오류 안내, 상태 변화, 입력 흐름, 상호작용까지 포함한다.
 
-토스의 공개 자료 중 오류 메시지 원칙과 이를 시스템으로 운영하는 방식은 오류·예외 처리의 참고 자료로 사용한다.[3][4]
+토스의 공개 자료 중 오류 메시지 원칙과 이를 시스템으로 운영하는 방식은 오류·예외 처리의 참고 자료로 사용한다.[1][2]
 
-제품 라이팅 원칙과 소비자 UX 가이드는 문구와 사용자 흐름의 참고 자료로 사용한다.[5][6]
+제품 라이팅 원칙과 소비자 UX 가이드는 문구와 사용자 흐름의 참고 자료로 사용한다.[3][4]
 
 팀은 이를 제품 경험의 공통 기준으로 삼는다.
 
@@ -35,7 +35,7 @@ StockSpoon에 나타나는 시스템은 토스가 공개한 제품 시스템을 
 
 ## Sources
 
-[3] https://toss.tech/article/how-to-write-error-message — 좋은 에러 메시지를 만드는 6가지 원칙
-[4] https://toss.tech/article/introducing-toss-error-message-system — 가이드라인을 시스템으로 만드는 법
-[5] https://toss.tech/article/8-writing-principles-of-toss — 토스의 8가지 라이팅 원칙들
-[6] https://developers-apps-in-toss.toss.im/design/consumer-ux-guide — 앱인토스 UI/UX 가이드
+[1] https://toss.tech/article/how-to-write-error-message — 좋은 에러 메시지를 만드는 6가지 원칙
+[2] https://toss.tech/article/introducing-toss-error-message-system — 가이드라인을 시스템으로 만드는 법
+[3] https://toss.tech/article/8-writing-principles-of-toss — 토스의 8가지 라이팅 원칙들
+[4] https://developers-apps-in-toss.toss.im/design/consumer-ux-guide — 앱인토스 UI/UX 가이드
