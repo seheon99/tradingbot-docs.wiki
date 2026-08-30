@@ -5,7 +5,6 @@
 - [[백엔드 위키|Backend-Wiki]]
 - [[클라우드 위키|Cloud-Wiki]]
 - [[인공지능 위키|AI-Wiki]]
-- [[팀프로젝트 공지사항|Team-Project-Notices]]
 - [[팀프로젝트 운영 기준|Team-Project-Operations]]
 
 
