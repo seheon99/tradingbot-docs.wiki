@@ -1,11 +1,17 @@
 ## 위키 메뉴
 
 - [[홈|Home]]
-- [[기획|Planning]]
-- [[사용자 페르소나|User Persona]]
 - [[프론트엔드 위키|Frontend-Wiki]]
 - [[백엔드 위키|Backend-Wiki]]
 - [[클라우드 위키|Cloud-Wiki]]
+
+<details>
+<summary>기획</summary>
+
+- [[기획|Planning]]
+- [[사용자 페르소나|User Persona]]
+
+</details>
 
 <details>
 <summary>애자일</summary>
